@@ -8,7 +8,7 @@ title: Ruvane Bernstein
 
 ## Professional Summary
 
-**Senior Technical Writer** and **Electronics Engineer** with 20+ years delivering hardware, embedded systems, and API/developer documentation for enterprise and startup audiences. Proven remote collaborator across the U.S. and the UK, with expertise in Docs-as-Code, AI-assisted content workflows (Gemini AI), Swagger/OpenAPI, and translating complex schematics and troubleshooting procedures into clear, user-friendly content. Background as an electrical engineer gives an unusually strong technical grounding for hardware- and firmware-heavy documentation.
+**Senior Technical Writer** and **Electronics Engineer** with 20+ years delivering hardware, embedded systems, and API/developer documentation for enterprise and startup audiences. Proven remote collaborator across the U.S. and the UK, with expertise in Docs-as-Code, AI-assisted content workflows, Swagger/Postman/OpenAPI, cybersecurity, and translating complex schematics and troubleshooting procedures into clear, user-friendly content. Background as an electrical engineer gives an unusually strong technical grounding for hardware- and firmware-heavy documentation.
 
 References available on request.
 
@@ -36,7 +36,7 @@ References available on request.
 
 ## Core Skills & Technologies
 
-- **Technical Writing and DevEx:** API documentation, firmware & hardware integration guides, user manuals, technical specifications, knowledge bases, prompt engineering, user-centered docs for admins/developers
+- **Technical Writing, DevEx, and DevSecOps:** API documentation, firmware & hardware integration guides, user manuals, cybersecurity documentation, technical specifications, knowledge bases, prompt engineering, user-centered docs for admins/developers
 - **Electronics & Hardware:** Embedded systems, AV hardware, schematics, troubleshooting guides, installation and service manuals, compliance documentation, MicroPython/ESP32 integration
 - **AI & Modern Tools:** Gemini Generative AI for content generation, AI-enhanced content workflows
 - **Docs-as-Code & Authoring:** Markdown, GitHub, Postman, Swagger, OpenAPI, DITA/XML, Oxygen XML, FrameMaker, AuthorIT, MindTouch, ReadMe, Confluence
@@ -121,4 +121,4 @@ References available on request.
 - **BSc Electrical Engineering** — University of the Witwatersrand, Johannesburg, South Africa
 - **Technical Writing** — **Creating REST API Documentation** (I’d Rather Be Writing); **DITA and Content Reuse** (Scriptorium/Learning DITA); **UX/UI Development** (Cherryleaf); **Advanced Technical Content Creation & Technical Writing** (UK Institute of Technical Writing)
 - **AI** — AI for Content Creation, AI for Writing & Communicating, AI Fundamentals
-- **Other** — Microsoft Concepts of Cybersecurity; Scytale Cybersecurity SOC 2 Master Implementer Course; Salesforce Administration – Basic & Intermediate (Trailhead); Microsoft Certified Systems Engineer (Azlan Training)
+- **Other** — Google Cloud Cybersecurity Certificate, Microsoft Concepts of Cybersecurity; Scytale Cybersecurity SOC 2 Master Implementer Course; Salesforce Administration – Basic & Intermediate (Trailhead); Microsoft Certified Systems Engineer (Azlan Training)
