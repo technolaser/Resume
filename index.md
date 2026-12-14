@@ -24,7 +24,7 @@ References available on request.
 - [Join meetings using SIP on Google Meet hardware](https://knowledge.workspace.google.com/admin/meet-hardware/join-meetings-using-sip-on-google-meet-hardware) – Google Workspace Admin Help Center
 - [Google Workspace Meet interoperability FAQ](https://knowledge.workspace.google.com/admin/meet-hardware/meet-interoperability-faq) – Google Workspace Admin Help Center
 - [Bond Financials – API Developer's Guide](https://www.techno-laser.com/samples_extracts/Bond_Authentication_extract.jpeg)
-- [Bond Financials – API Reference Guide](https://www.techno-laser.com/samples_extracts/Bond_Userguide_extract.jpeg)
+- [Bond Financials – API User Guide](https://www.techno-laser.com/samples_extracts/Bond_Userguide_extract.jpeg)
 - [Intel TPM Tools User Guide](https://www.techno-laser.com/samples_extracts/Intel_TPM_Tools_User_Guide_xtr.pdf) – Intel TPM cybersecurity user documentation
 - [Kramer Electronics – TP-577HDCP DVI to DGKat Transmitter](https://www.techno-laser.com/samples_extracts/KramerElectronics_TP-577HDCP_xtr.pdf)
 - [BigBand Networks – MSP2000 Hardware Installation & Replacement Guide](https://www.techno-laser.com/samples_extracts/BigBandNetworks_MSP2000_Install_Guide_xtr.pdf) – TV-over-IP engineering documentation
